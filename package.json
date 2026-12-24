@@ -1,0 +1,45 @@
+{
+  "name": "@sonn-audio/node-jellyfin",
+  "version": "0.1.0",
+  "description": "The music side of the Jellyfin API for Node.js: sign in, browse, search, stream and report playback",
+  "license": "Apache-2.0",
+  "author": "Rudy Berends",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "!dist/**/*.test.*",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node --test dist/*.test.js",
+    "prepare": "npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "typescript": "^5.6"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sonn-audio/node-jellyfin.git"
+  },
+  "keywords": [
+    "jellyfin",
+    "music",
+    "audio",
+    "media-server",
+    "streaming"
+  ]
+}
