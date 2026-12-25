@@ -11,7 +11,7 @@ jobs:
     permissions:
       contents: read
       # Trusted publishing: npm takes a short-lived OIDC token from this job instead of a stored
-      # token, which expired and failed the publish of 0.9.0.
+      # token, which would expire.
       id-token: write
 
     steps:
