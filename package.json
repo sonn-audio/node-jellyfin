@@ -1,6 +1,6 @@
 {
   "name": "@sonn-audio/node-jellyfin",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "The music side of the Jellyfin API for Node.js: sign in, browse, search, stream and report playback",
   "license": "Apache-2.0",
   "author": "Rudy Berends",
